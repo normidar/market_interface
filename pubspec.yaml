@@ -1,6 +1,6 @@
 ---
 dependencies:
-  finance_kline_core: ^0.0.3
+  finance_kline_core: ">=0.0.3 <0.2.0"
 description: '''A interface library for market data providers.'''
 dev_dependencies:
   auto_exporter: ^4.0.0
